@@ -1,0 +1,20 @@
+2026-06-16 16:20:18,737 - INFO - Weather report for Hyderabad saved successfully.
+2026-06-16 16:20:53,616 - INFO - Weather report with id 4 deleted successfully.
+2026-06-16 16:21:05,227 - INFO - Weather data exported successfully.
+2026-06-16 16:21:17,162 - INFO - Application exited by user.
+2026-06-16 16:30:54,493 - INFO - Connected to MySQL database successfully.
+2026-06-16 16:30:54,493 - ERROR - Failed to connect to MySQL database.
+2026-06-16 16:31:03,601 - INFO - Weather report for New York saved successfully.
+2026-06-16 16:32:15,713 - INFO - Connected to MySQL database successfully.
+2026-06-16 16:32:15,713 - ERROR - Failed to connect to MySQL database.
+2026-06-16 16:32:22,053 - INFO - Weather report for Karimnagar saved successfully.
+2026-06-16 16:35:32,583 - INFO - Connected to MySQL database successfully.
+2026-06-16 16:35:32,583 - ERROR - Failed to connect to MySQL database.
+2026-06-16 16:38:25,362 - INFO - Connected to MySQL database successfully.
+2026-06-16 16:38:34,716 - ERROR - user entered invalind number for menu choice.
+2026-06-16 16:38:40,045 - INFO - Weather report for Hyderabad saved successfully.
+2026-06-16 16:38:49,577 - INFO - Weather report for Mumbai saved successfully.
+2026-06-16 16:38:54,747 - ERROR - user entered invalind number for menu choice.
+2026-06-16 16:39:35,931 - INFO - Weather report for Bangalore saved successfully.
+2026-06-16 16:40:19,622 - INFO - Weather report for Bengaluru saved successfully.
+2026-06-16 16:40:36,716 - INFO - Weather report for Bombay saved successfully.

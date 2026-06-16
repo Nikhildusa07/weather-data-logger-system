@@ -1,0 +1,11 @@
+Mawsynram | 21.9
+Arica | 18.4
+Kufra | 30.8
+Greenwich | 23.9
+Quito | 13.1
+Reykjavík | 16.1
+Kebili | 33.4
+Hyderabad | 36.2
+New York | 15.2
+Karimnagar | 38.2
+Hyderabad | 36.0
